@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kristlik duo | Üks usk. Üks eesmärk.</title>
+<meta name="description" content="Kaks noort, üks usk ja soov jagada Jeesuse armastust.">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#090b0f;color:#f4f6f8;font-family:Arial,sans-serif;line-height:1.7}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1100px,90%);margin:auto}
+header{position:sticky;top:0;background:#090b0fee;border-bottom:1px solid #252b35;z-index:5}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.logo{font-weight:bold;letter-spacing:3px}
+.logo span{color:#aab8ca}
+.links{display:flex;gap:22px;color:#aab2bf;font-size:14px}
+.hero{min-height:650px;display:flex;align-items:center;background:radial-gradient(ellipse at 80% 30%,#27344855,transparent 55%)}
+.tag{color:#aab8ca;text-transform:uppercase;letter-spacing:4px;font-size:12px}
+h1{font-size:clamp(55px,10vw,115px);line-height:.95;letter-spacing:-6px;margin:25px 0}
+h1 span{color:#aab8ca}
+.hero p,.muted{color:#aab2bf;max-width:570px}
+.btn{display:inline-block;padding:13px 22px;border-radius:30px;margin:20px 10px 0 0;font-weight:bold}
+.primary{background:#edf1f5;color:#090b0f}
+.secondary{border:1px solid #424b59}
+section{padding:90px 0;border-top:1px solid #252b35}
+h2{font-size:clamp(38px,6vw,65px);line-height:1.05;letter-spacing:-3px;margin:15px 0 25px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:#121720;border:1px solid #29313d;border-radius:20px;padding:28px}
+.card h3{font-size:22px}
+.card p{color:#aab2bf}
+.verse{background:linear-gradient(130deg,#202c3b,#11151c);padding:45px;border-radius:22px;border:1px solid #354050}
+.verse blockquote{font-size:clamp(25px,4vw,40px);line-height:1.3;margin:20px 0}
+.plan{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+form{background:#121720;border:1px solid #29313d;padding:25px;border-radius:20px}
+input,textarea{width:100%;padding:14px;background:#090d13;color:white;border:1px solid #394353;border-radius:10px;margin:8px 0 18px;font:inherit}
+textarea{min-height:120px}
+button{border:0;cursor:pointer;font-size:15px}
+.contact{display:flex;justify-content:space-between;align-items:center;gap:25px}
+footer{padding:25px 0;border-top:1px solid #252b35;color:#8993a2;font-size:13px}
+@media(max-width:700px){.links{gap:10px;font-size:11px;flex-wrap:wrap;justify-content:flex-end}.grid,.plan{grid-template-columns:1fr}.hero{min-height:570px}h1{letter-spacing:-3px}.verse{padding:25px}.contact{display:block}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap">
+<nav>
+<a class="logo" href="#home">KRISTLIK <span>DUO</span></a>
+<div class="links">
+<a href="#meist">Meist</a>
+<a href="#usk">Usk</a>
+<a href="#piibel">Piibel</a>
+<a href="#palve">Palve</a>
+<a href="#kontakt">Kontakt</a>
+</div>
+</nav>
+</div>
+</header>
+
+<main>
+<div class="hero" id="home">
+<div class="wrap">
+<div class="tag">Kaks noort · Üks usk · Üks eesmärk</div>
+<h1>ELAME<br>USUS<span>.</span><br>JAGAME<br>LOOTUST<span>.</span></h1>
+<p>Soovime jagada Jeesuse sõnumit, julgustada teisi usuteel ning tuletada meelde, et Jumala armastus on igaühe jaoks.</p>
+<a class="btn primary" href="https://www.instagram.com/">Jälgi Instagramis ↗</a>
+<a class="btn secondary" href="#meist">Tutvu meiega</a>
+</div>
+</div>
+
+<section id="meist">
+<div class="wrap">
+<div class="tag">01 / Meist</div>
+<h2>Miks me seda teeme?</h2>
+<p class="muted">Oleme kaks noort, kes tahavad kasvada usus ja jagada seda, mida Jeesus meie jaoks tähendab.</p>
+<div class="grid">
+<div class="card">
+<h3>Jeesus esikohal</h3>
+<p>Meie soov on suunata tähelepanu Jeesusele ning jagada Piibli sõnumit arusaadaval ja tänapäevasel viisil.</p>
+</div>
+<div class="card">
+<h3>Usk, mis ühendab</h3>
+<p>Julgustame üksteist, õpime koos ning loome sisu, mis aitab inimestel Jumalat paremini tundma õppida.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="usk">
+<div class="wrap">
+<div class="tag">02 / Meie usk</div>
+<h2>Sõna, mis jääb püsima.</h2>
+<div class="verse">
+<div class="tag">Nädala piiblisalm</div>
+<blockquote>„Sest nõnda on Jumal maailma armastanud, et ta oma ainusündinud Poja on andnud.”</blockquote>
+<p>Johannese 3:16</p>
+</div>
+</div>
+</section>
+
+<section id="piibel">
+<div class="wrap">
+<div class="tag">03 / Kasva usus</div>
+<h2>Piibli lugemise plaan.</h2>
+<p class="muted">Loe iga päev väike lõik, mõtle loetu üle ja räägi Jumalaga palves.</p>
+<div class="plan">
+<div class="card">
+<div class="tag">1. päev</div>
+<h3>Jumala armastus</h3>
+<p>Loe Johannese 3:16–21. Mida see kirjakoht Jumala armastuse kohta õpetab?</p>
+</div>
+<div class="card">
+<div class="tag">2. päev</div>
+<h3>Ära karda</h3>
+<p>Loe Jesaja 41:10. Millistes olukordades vajad Jumala julgustust?</p>
+</div>
+<div class="card">
+<div class="tag">3. päev</div>
+<h3>Usalda Jumalat</h3>
+<p>Loe Õpetussõnad 3:5–6. Kuidas saad Jumalat oma valikutes usaldada?</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="palve">
+<div class="wrap">
+<div class="tag">04 / Palvesoovid</div>
+<h2>Sa ei pea üksi olema.</h2>
+<p class="muted">Kui sul on midagi südamel, võid meiega palvesoovi jagada.</p>
+<form action="mailto:" method="post" enctype="text/plain">
+<label for="prayer">Sinu palvesoov</label>
+<textarea id="prayer" name="Palvesoov" placeholder="Kirjuta siia oma palvesoov..." required></textarea>
+<button class="btn primary" type="submit">Saada palvesoov ↗</button>
+<p class="muted">Ära kirjuta siia paroole, aadresse ega muud väga isiklikku infot.</p>
+</form>
+</div>
+</section>
+
+<section id="kontakt">
+<div class="wrap contact">
+<div>
+<div class="tag">05 / Kontakt</div>
+<h2>Hoiame ühendust.</h2>
+<p class="muted">Jälgi meie tegemisi Instagramis ja saa osa sellest teekonnast.</p>
+</div>
+<a class="btn primary" href="https://www.instagram.com/">Instagram ↗</a>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+© 2026 KRISTLIK DUO · Üks usk. Üks eesmärk. Kogu au Jumalale.
+</div>
+</footer>
+</body>
+</html>
