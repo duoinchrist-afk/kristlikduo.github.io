@@ -1,0 +1,4 @@
+# Plain static site: no framework, no dependencies, no build step.
+# The site is served as-is from the repository root.
+[build]
+  publish = "."
